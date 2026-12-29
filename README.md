@@ -7,4 +7,4 @@ Standalone, single-file interface preview for user testing. This is **not** the 
 - The preview offers no authentication, live fleet tracking, messaging, payment, or operational controls.
 - A `noindex,nofollow` robots directive is set to discourage search indexing; the page remains accessible to people with its direct URL.
 
-To run locally, open `index.html` in a modern browser. The page has no external script, font, or asset dependencies.
+To run locally, serve this directory over HTTP (for example, `python -m http.server`) and open the local URL; do not use a `file://` URL because browsers block the preview's same-origin JavaScript asset loading there. The page has no third-party script, font, or asset dependencies.
